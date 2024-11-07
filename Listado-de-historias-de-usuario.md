@@ -2,7 +2,6 @@
 
 | Funcionalidad          | Responsable| 
 |------------------------|--------------|
-|Log in administrador | Daniel Andrade |
 |Crear Post | Daniel Andrade |
 |Editar Post | Daniel Andrade |
 |Eliminar Post | Daniel Andrade |
