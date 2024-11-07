@@ -4,6 +4,9 @@
 |------------------------|--------------|
 |Crear Post | Daniel Andrade |
 |Editar Post | Daniel Andrade |
+|Eliminar Post | Daniel Andrade |
 |Crear Page | Nixon Ortiz |
 |Editar Page | Felix Orduz |
+|Crear tag | Daniel Oicatá |
 |Editar tag | Daniel Oicatá |
+|Eliminar tag | Daniel Oicatá |
