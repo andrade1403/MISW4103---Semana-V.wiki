@@ -11,6 +11,3 @@
 |Crear tag | Daniel Oicatá |
 |Editar tag | Daniel Oicatá |
 |Eliminar tag | Daniel Oicatá |
-|Crear miembro| Daniel Andrade |
-|Editar miembro| Daniel Andrade |
-|Eliminar miembro | Daniel Oicatá |
