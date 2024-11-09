@@ -1,2 +1,8 @@
-#### Historias de usuario
-* [Listado de historias de usuario](Listado-de-historias-de-usuario)
+#### Funcionalidades
+* [Listado de funcionalidades](Listado-de-funcionalidades)
+----------------------------------------------------------
+#### Escenarios de pruebas
+* [Escenarios de pruebas](Escenarios de pruebas)
+------------------------------------------------
+#### Pros y Contras
+* [Pros y Contras](Pros-y-Contras)
