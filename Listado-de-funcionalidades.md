@@ -7,6 +7,6 @@
 | Eliminar Post | Da la capacidad de eliminar un post previamente publicado. | Daniel Andrade |
 | Crear Page || Nixon Ortiz |
 |Editar Page || Felix Orduz |
-| Crear Tag || Daniel Oicatá |
-| Editar Tag || Daniel Oicatá |
-| Eliminar Tag || Daniel Oicatá |
+| Crear Tag |El usuario administrador puede crear un tag, añadiendo el nonbre y la descripción.| Daniel Oicatá |
+| Editar Tag |El usuario administrador puede editar un tag, modificando la descripción.| Daniel Oicatá |
+| Eliminar Tag |El usuario administrador puede eliminar un tag previamente publicado.| Daniel Oicatá |
