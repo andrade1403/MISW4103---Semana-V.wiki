@@ -9,4 +9,5 @@
 |------|
 | **Velocidad de las pruebas:** Dependiendo de la máquina donde se ejecuten las pruebas, la velocidad varía dependiendo del recurso donde se ejecute. |
 | **Ejecución inicial:** Cuando se empiezan a correr las pruebas por primera vez, Cypress da errores inesperados como que no carga Ghost a tiempo. Por lo cual, en nuestras corridas siempre fue necesario desplegar Cypress dos veces para que las pruebas ejecutaran exitosamente. |
-| **
+| **Un solo archivo de pruebas:** Cuando las pruebas programadas se pusieron en el mismo archivo .cy.js, las pruebas no ejecutaban exitosamente. A partir de la tercera prueba, Ghost ya no cargaba y las pruebas no ejecutaban. |
+|
