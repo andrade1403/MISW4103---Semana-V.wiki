@@ -13,3 +13,6 @@
 | Crear Tag |El usuario administrador puede crear un tag, añadiendo el nonbre y la descripción.| Daniel Oicatá |
 | Editar Tag |El usuario administrador puede editar un tag, modificando la descripción.| Daniel Oicatá |
 | Eliminar Tag |El usuario administrador puede eliminar un tag previamente publicado.| Daniel Oicatá |
+| Crear Member |El usuario administrador puede crear un member, añadiendo el nonbre y el email.| Felix Orduz |
+| Editar Member |El usuario administrador puede editar un member, modificando el nombre o el email | Felix Orduz |
+| Eliminar Member | El usuario administrador puede eliminar un member previamente creado.| Felix Orduz |
