@@ -12,3 +12,8 @@
 | E0008 | Eliminar un tag previamente creado. | Eliminar tag |
 | E0009 | Crear un tag duplicado nombre y la descripción. | Crear tag |
 | E00010 | Crear un tag con caracteres especiales. | Crear tag |
+| E011 | Crear un page con titulo y contenido. | Crear Page |
+| E012 | Crear un page vacio. | Crear Page |
+| E013 | Editar el titulo de un page previamente creado. | Editar Page |
+| E014 | Cambiar de estado de publicado a draft de la page. | Unpublish Page |
+| E015 | Eliminamos un page previamente creado. | Eliminar Page |
