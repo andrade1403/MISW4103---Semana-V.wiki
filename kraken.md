@@ -7,6 +7,6 @@
 
 | Cons |
 |------|
-| Limitaciones con un solo archivo de pruebas: Al agrupar todas las pruebas en un solo archivo .feature, las pruebas no se ejecutaban de manera exitosa. Asumimos que la limitación se da ya que abre muchas ventanas de Chrome y sucedía que Ghost no cargaba correctamente. |
-| Instalación de Kraken: Si bien Kraken se puede instalar a través de npm, requiere Android Studio como prerequisito. Lo anterior genero complicación dado que Android Studio es una herramienta pesada y si solo se van a realizar pruebas de web, tener SDK y demás pasa a segundo plano. |
-| Presenta más trabajo que otras herramientas: El hecho de tener que escribir el .feature y aparte tener que escribir los steps, hace que presente mucho más trabajo que otras herramientas que solo se enfocan en código. |
+| **Limitaciones al usar un único archivo de pruebas:** Al agrupar todas las pruebas en un solo archivo .feature, las pruebas no se ejecutaban correctamente. Esto parecía deberse a que se abrían demasiadas ventanas de Chrome simultáneamente, lo cual impedía que Ghost cargara de forma adecuada. |
+| **Requisitos de instalación de Kraken:** Aunque Kraken puede instalarse a través de npm, requiere Android Studio como prerequisito. Esto puede ser un inconveniente, ya que Android Studio es una herramienta pesada y, si solo se planea realizar pruebas web, la necesidad de tener el SDK y demás componentes resulta innecesaria. |
+| **Carga de trabajo adicional en comparación con otras herramientas:** Kraken requiere escribir tanto el archivo .feature como los pasos (steps.js), lo que representa una carga de trabajo mayor en comparación con herramientas que permiten escribir pruebas únicamente en código. |
