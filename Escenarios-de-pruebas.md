@@ -17,3 +17,6 @@
 | E00013 | Editar el titulo de un page previamente creado. | Editar Page |
 | E00014 | Cambiar de estado de publicado a draft de la page. | Unpublish Page |
 | E00015 | Eliminamos un page previamente creado. | Eliminar Page |
+| E00015 | Eliminamos un page previamente creado. | Eliminar Page |
+| E00015 | Eliminamos un page previamente creado. | Eliminar Page |
+| E00015 | Eliminamos un page previamente creado. | Eliminar Page |
