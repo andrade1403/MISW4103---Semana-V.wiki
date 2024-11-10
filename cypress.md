@@ -7,7 +7,7 @@
 
 | Cons |
 |------|
-| **Velocidad de las pruebas:** Dependiendo de la máquina donde se ejecuten las pruebas, la velocidad varía dependiendo del recurso donde se ejecute. |
-| **Ejecución inicial:** Cuando se empiezan a correr las pruebas por primera vez, Cypress da errores inesperados como que no carga Ghost a tiempo. Por lo cual, en nuestras corridas siempre fue necesario desplegar Cypress dos veces para que las pruebas ejecutaran exitosamente. |
-| **Un solo archivo de pruebas:** Cuando las pruebas programadas se pusieron en el mismo archivo .cy.js, las pruebas no ejecutaban exitosamente. A partir de la tercera prueba, Ghost ya no cargaba y las pruebas no ejecutaban. |
-|
+| **Variación en la velocidad de ejecución:** La velocidad de las pruebas en Cypress depende del rendimiento de la máquina en la que se ejecutan, variando según los recursos disponibles. |
+| **Errores en la primera ejecución:** Al iniciar las pruebas por primera vez, Cypress suele mostrar errores inesperados, como problemas para cargar Ghost a tiempo. En nuestras ejecuciones, fue necesario iniciar Cypress dos veces para que las pruebas se ejecutaran correctamente. |
+| **Limitaciones con un solo archivo de pruebas:** Al agrupar todas las pruebas en un solo archivo .cy.js, las pruebas no se ejecutaban de manera exitosa. A partir de la tercera prueba, Ghost dejaba de cargar, lo que impedía la continuidad de las pruebas. |
+| **Inconsistencias en sistemas operativos diferentes:** Al ejecutar las pruebas en distintos sistemas operativos, se detectaron errores específicos de ciertos sistemas que no ocurrían en otros, afectando la consistencia de los resultados. |
